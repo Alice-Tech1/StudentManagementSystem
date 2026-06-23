@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/forms/SearchStudentForm.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/forms/ViewStudents.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/model/Student.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/forms/UpdateStudentForm.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/forms/HomePage.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/dao/StudentDAO.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/forms/MarksForm.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/dao/MarksDAO.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/model/Marks.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/forms/RegistrationForm.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/database/DBConnection.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/forms/Dashboard.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/main/Main.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/forms/ReportsForm.java</file>
+            <file>file:/C:/Users/HP/Desktop/project/StudentManagementSystem/src/forms/LoginForm.java</file>
+        </group>
+    </open-files>
+</project-private>

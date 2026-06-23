@@ -1,0 +1,13 @@
+==================================================
+          ACADEMIC PERFORMANCE REPORT ENTRY       
+==================================================
+Student ID         : STU4804
+Mathematics Mark   : 90
+Java Programming   : 89
+Database Design    : 90
+--------------------------------------------------
+Calculated Total   : 269.0
+Class Average      : 89.67%
+Final Letter Grade : A
+==================================================
+
